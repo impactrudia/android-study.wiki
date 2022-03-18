@@ -1,4 +1,4 @@
-# [#21](https://github.com/impactrudia/android-study/pull/21) TIL
+# [#21](https://github.com/impactrudia/android-study/pull/21)
 - Retrofit은 ScalarsConverterFactory와 URI 필요
 - ScalarsConvert는 String 반환
 - "lazy instantiation"은 불필요한 계산이나 다른 컴퓨팅 리소스 사용을 피하기 위해 실제로 해당 개체가 필요할 때까지 의도적으로 지연
