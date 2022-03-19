@@ -1,3 +1,12 @@
+# [#23](https://github.com/impactrudia/android-study/pull/23)
+- Parcelable 필요한 이유
+  - 엑티비티 데이터 전달할 경우 직렬화 Serializable(직렬화가능)하거나 Parcelable(포장가능)한 객체로 만들어야만 보낼 수 있다.
+  - Parcelable을 구현하는 과정이 귀찮아 보이지만, kotlin을 사용중이라면 귀찮은 작업이 줄어든다. 
+  - 'kotlin-android-extensions' 플러그인을 사용하면 @Parcelize를 사용하여 구현 가능.
+- Transformations class
+  - Transformations는 LiveData를 위한 클래스
+  - 상태값이 변경될 때, 뷰에 새로운 값을 넘겨준다.
+
 # [#21](https://github.com/impactrudia/android-study/pull/21)
 - Retrofit은 ScalarsConverterFactory와 URI 필요
 - ScalarsConvert는 String 반환
