@@ -1,3 +1,5 @@
+# [#24](https://github.com/impactrudia/android-study/pull/24)
+
 # [#23](https://github.com/impactrudia/android-study/pull/23)
 - Parcelable 필요한 이유
   - 엑티비티 데이터 전달할 경우 직렬화 Serializable(직렬화가능)하거나 Parcelable(포장가능)한 객체로 만들어야만 보낼 수 있다.
