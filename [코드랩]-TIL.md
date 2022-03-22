@@ -1,4 +1,8 @@
 # [#24](https://github.com/impactrudia/android-study/pull/24)
+- @Insert(onConflict = OnConflictStrategy.REPLACE)
+  - 이미 있는 데이터인 경우 기존에 있던 데이터를 덮어 씌운다.
+- Room
+  - 복잡하고 구조적인데이터를 위한 솔루션을 추천된다. 왜냐하면 파일시스템은 디바이스 파일시스템에서 구조적인 데이터를 저장하는 가장 좋은 방법은 로컬 SQLite 데이터베이스이다
 
 # [#23](https://github.com/impactrudia/android-study/pull/23)
 - Parcelable 필요한 이유
